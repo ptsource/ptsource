@@ -20,38 +20,38 @@ PTSource is a software solutions provider. We provide efficient, reliable and ch
 
 ### Our Github Pages
 
-    * [MiniVMDOS](https://ptsource.github.io/MiniVMDOS/)
-    * [X86-DOS-OS-Builder](https://ptsource.github.io/X86-DOS-OS-Builder/)
-    * [MiniVM](https://ptsource.github.io/MiniVM/)
-    * [Developer-Platform](https://ptsource.github.io/Developer-Platform/)
-    * [PolyDraw](https://ptsource.github.io/PolyDraw/)
-    * [PTLynx](https://ptsource.github.io/PTLynx/)
-    * [MuLinux](https://ptsource.github.io/PTLynx/MuLinux/)
+* [MiniVMDOS](https://ptsource.github.io/MiniVMDOS/)
+* [X86-DOS-OS-Builder](https://ptsource.github.io/X86-DOS-OS-Builder/)
+* [MiniVM](https://ptsource.github.io/MiniVM/)
+* [Developer-Platform](https://ptsource.github.io/Developer-Platform/)
+* [PolyDraw](https://ptsource.github.io/PolyDraw/)
+* [PTLynx](https://ptsource.github.io/PTLynx/)
+* [MuLinux](https://ptsource.github.io/PTLynx/MuLinux/)
 
 ### Our Github Repos</well>
 
-    * [MiniVMDOS](https://github.com/ptsource/MiniVMDOS)
-    * [X86-DOS-OS-Builder](https://github.com/ptsource/X86-DOS-OS-Builder)
-    * [MiniVM](https://github.com/ptsource/MiniVM)
-    * [Developer-Platform](https://github.com/ptsource/Developer-Platform)
-    * [PolyDraw](https://github.com/ptsource/PolyDraw)
-    * [PTLynx](https://github.com/ptsource/PTLynx)
-    * [MuLinux](https://github.com/ptsource/MuLinux)
+* [MiniVMDOS](https://github.com/ptsource/MiniVMDOS)
+* [X86-DOS-OS-Builder](https://github.com/ptsource/X86-DOS-OS-Builder)
+* [MiniVM](https://github.com/ptsource/MiniVM)
+* [Developer-Platform](https://github.com/ptsource/Developer-Platform)
+* [PolyDraw](https://github.com/ptsource/PolyDraw)
+* [PTLynx](https://github.com/ptsource/PTLynx)
+* [MuLinux](https://github.com/ptsource/MuLinux)
 
 ### Our Web Tools
 
-    * [Javascript Obfuscator](https://jso.ptsource.eu/)
-    * [JavaScript Beautifier](https://jsb.ptsource.eu/)
-    * [Responsive Website Verifier](https://amr.ptsource.eu/)
-    * [HTPASSWD Generator](https://htp.ptsource.eu/)
-    * [Base64 DataURI Generator](https://b64.ptsource.eu/)
-    * [AppleSoft Basic Emulator](https://applesoftbasic.ptsource.eu/)
+* [Javascript Obfuscator](https://jso.ptsource.eu/)
+* [JavaScript Beautifier](https://jsb.ptsource.eu/)
+* [Responsive Website Verifier](https://amr.ptsource.eu/)
+* [HTPASSWD Generator](https://htp.ptsource.eu/)
+* [Base64 DataURI Generator](https://b64.ptsource.eu/)
+* [AppleSoft Basic Emulator](https://applesoftbasic.ptsource.eu/)
 
 ### Our Web Demos
 
-    * [Web Designs Demos](https://designs.ptsource.eu/)
-    * [MiniVMDOS Gallery](https://minivmdos.ptsource.eu/)
-    * [Weblock Demo](https://weblock.demo.ptsource.eu/)
+* [Web Designs Demos](https://designs.ptsource.eu/)
+* [MiniVMDOS Gallery](https://minivmdos.ptsource.eu/)
+* [Weblock Demo](https://weblock.demo.ptsource.eu/)
 
 
 <p align="center" width="100%">
